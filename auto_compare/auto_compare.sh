@@ -3,7 +3,7 @@
 # This script is used to keep track of files contents and compare them if changed.
 #
 # To check if any file that was hashed has changed.
-#  auto_comapre
+#  auto_compare
 #
 # To Add files or folders to the hash:
 #  auto_compare add somefile.txt
